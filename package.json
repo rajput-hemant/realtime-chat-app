@@ -46,7 +46,7 @@
     "@types/react-dom": "19.3.0",
     "autoprefixer": "10.7.1",
     "eslint": "8.57.1",
-    "eslint-config-next": "14.2.35",
+    "eslint-config-next": "16.5.1",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-tailwindcss": "^3.18.3",
     "husky": "^9.1.7",
